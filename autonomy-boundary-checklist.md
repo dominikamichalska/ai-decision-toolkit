@@ -4,7 +4,7 @@ Five questions to answer before you let a system decide something on its own.
 
 ## Why I made this
 
-A few years ago I designed a verifier for grant applications, the kind that run
+At an AI startup I designed a verifier for grant applications, the kind that run
 to 200 pages and take a person five hours to check. My first design had the
 system scoring the applications itself. I was quite pleased with it.
 
@@ -13,8 +13,8 @@ designed should not exist. Not because the model was bad at reading. Because
 nobody could tell me who was responsible when it was wrong, and once you ask
 that question out loud about a grant decision, the answer has to be a person.
 
-We shipped a different version. It cut verification from five hours to two, and
-a human still made the call. That is the whole idea behind this checklist.
+We piloted a different version. In the pilot, final verification went from five
+hours to two or three, and a human still made the call. That is the whole idea behind this checklist.
 
 Here is the pattern I keep running into: **automation rarely fails at the demo.
 It fails a few weeks later, quietly, when the team stops trusting it.** And when
